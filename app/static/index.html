@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Voice Translate (Pa-Hi-En)</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="static/style.css">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>Voice Translator</h1>
+            <p>Speak in one language, read in another.</p>
+        </header>
+
+        <main>
+            <div class="controls">
+                <div class="language-group">
+                    <label for="source-lang">Speak in:</label>
+                    <select id="source-lang">
+                        <option value="en">English (English)</option>
+                        <option value="hi">Hindi (हिन्दी)</option>
+                        <option value="pa">Punjabi (ਪੰਜਾਬੀ)</option>
+                    </select>
+                </div>
+
+                <div class="language-group">
+                    <label for="target-lang">Translate into:</label>
+                    <select id="target-lang">
+                        <option value="hi">Hindi (हिन्दी)</option>
+                        <option value="en">English (English)</option>
+                        <option value="pa">Punjabi (ਪੰਜਾਬੀ)</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="transcription-area">
+                <div class="status-indicator">
+                    <button id="toggle-btn" class="btn start">
+                        <span class="icon">Microphone</span>
+                        <span id="btn-text">Start Listening</span>
+                    </button>
+                    <span id="status-text" class="status-text">Ready</span>
+                </div>
+
+                <div class="box">
+                    <h3>You Said:</h3>
+                    <p id="transcript" class="content-text placeholder">Your speech will appear here...</p>
+                </div>
+
+                <div class="box result-box">
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <h3>Translation:</h3>
+                        <button id="speak-btn" class="btn"
+                            style="padding: 0.4rem 1rem; font-size: 0.9rem; background: transparent; color: var(--primary-color); border: 1px solid var(--primary-color);">
+                            🔊 Speak
+                        </button>
+                    </div>
+                    <p id="translation" class="content-text placeholder">Translation will appear here...</p>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="static/script.js"></script>
+</body>
+
+</html>
